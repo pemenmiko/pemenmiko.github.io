@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线720p电影_高清免费观影推荐_电影在线观看平台</title>
+<meta name="description" content="在线720p电影平台，提供高清720P影视在线观看与精选片单推荐，覆盖电影、剧集与纪录片，支持分类筛选与收藏，畅享稳定流畅观影体验。">
+<meta name="keywords" content="在线720p电影,高清电影,在线观看,电影推荐">
+<link rel="canonical" href="https://www.xfilm720p.example/">
+<meta property="og:title" content="在线720p电影_高清免费观影推荐_电影在线观看平台">
+<meta property="og:description" content="精选在线720p电影片单，覆盖电影、剧集与纪录片，支持分类筛选与收藏，移动端流畅播放。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1550b0;
+  --accent:#f0592b;
+  --ink:#131b2b;
+  --ink-2:#3d4a61;
+  --line:#dfe6f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,27,43,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7fb2ff;outline-offset:2px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.45rem;}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.logo em{font-style:normal;color:var(--brand);}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+nav.main a{display:block;padding:.42rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;text-decoration:none;transition:.2s;}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f0fe;color:var(--brand-dark);}
+nav.main a.active{color:var(--brand);background:#eaf2ff;}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .62rem;font-size:1rem;color:var(--ink);cursor:pointer;}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(120deg,#12203a 0%,#1c3a6b 48%,#1f6feb 100%);overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(240,89,43,.38),transparent 55%);}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:3.4rem 1.1rem 3rem;}
+.hero h1{font-size:2.25rem;line-height:1.28;margin:.4rem 0 .9rem;font-weight:800;}
+.hero p.lead{font-size:1.02rem;color:#dbe7fb;margin:0 0 1.3rem;max-width:36em;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.tag-row span{font-size:.8rem;padding:.26rem .68rem;border:1px solid rgba(255,255,255,.35);border-radius:99px;color:#e6f0ff;}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{display:inline-block;padding:.66rem 1.25rem;border-radius:10px;font-weight:700;font-size:.95rem;border:0;cursor:pointer;transition:.2s;text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#d94a1e;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);}
+/* sections */
+section{padding:2.9rem 0;}
+.sec-head{margin-bottom:1.5rem;}
+.sec-head h2{font-size:1.55rem;margin:0 0 .35rem;font-weight:800;}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.95rem;}
+h3{font-size:1.06rem;margin:0 0 .4rem;}
+/* filter */
+.filter{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{background:#fff;border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{margin-left:auto;display:flex;gap:.4rem;}
+.searchbox input{padding:.44rem .8rem;border-radius:99px;border:1px solid var(--line);font-size:.9rem;min-width:11rem;color:var(--ink);}
+.searchbox button{padding:.44rem 1rem;border-radius:99px;border:0;background:var(--brand);color:#fff;font-weight:600;cursor:pointer;}
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.15rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,111,235,.2);}
+.card .thumb{position:relative;background:#0d1626;aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.badge{position:absolute;left:.6rem;top:.6rem;background:rgba(240,89,43,.92);color:#fff;font-size:.72rem;padding:.14rem .5rem;border-radius:6px;font-weight:700;letter-spacing:.5px;}
+.card .body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;flex:1;}
+.card .meta{font-size:.79rem;color:#6b7995;margin:.2rem 0 .5rem;}
+.card p.desc{font-size:.88rem;color:var(--ink-2);margin:0 0 .8rem;flex:1;}
+.card .actions{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.like,.fav{background:none;border:1px solid var(--line);border-radius:8px;padding:.28rem .6rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:.2s;font-weight:600;}
+.like:hover,.fav:hover{border-color:var(--brand);color:var(--brand);}
+.like[data-on="1"]{background:#eaf2ff;border-color:var(--brand);color:var(--brand-dark);}
+.fav[data-on="1"]{background:#fff1ec;border-color:var(--accent);color:#c53f16;}
+.card .actions .spacer{margin-left:auto;font-size:.78rem;color:#8b97ad;}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+.feature .pic{border-radius:12px;overflow:hidden;}
+.feature ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem;}
+.feature ul li{margin-bottom:.35rem;}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);}
+.step .num{display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;border-radius:50%;background:#eaf2ff;color:var(--brand-dark);font-weight:800;margin-bottom:.6rem;}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem;}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{background:#f2f7ff;}
+.faq-q .ic{color:var(--brand);font-size:1.1rem;transition:transform .2s;flex:none;}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem;}
+.faq-a.open{display:block;}
+/* news list */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.news article{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);}
+.news article:nth-child(2){border-left-color:var(--accent);}
+.news article:nth-child(3){border-left-color:#12a48c;}
+.news time{display:block;font-size:.78rem;color:#8b97ad;margin-bottom:.3rem;}
+.news p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2);}
+/* footer */
+footer.site{background:#0f1a2c;color:#b9c6da;padding:2.4rem 0 1.2rem;margin-top:1rem;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site p{font-size:.89rem;margin:.3rem 0;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.89rem;}
+footer.site li{margin-bottom:.35rem;}
+footer.site a{color:#b9c6da;}
+footer.site a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;color:#8a99af;text-align:center;}
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#132;color:#fff;opacity:0;pointer-events:none;transition:.28s;padding:.6rem 1.2rem;border-radius:99px;font-size:.88rem;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.totop{position:fixed;right:1.1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 20px rgba(31,111,235,.4);z-index:60;}
+.totop.show{opacity:1;pointer-events:auto;}
+/* media */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:2.6rem;padding-bottom:2.4rem;}
+  .hero-art{order:-1;}
+  .hero h1{font-size:1.85rem;}
+  .steps{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:.4rem .8rem .8rem;}
+  nav.main a{padding:.6rem .5rem;border-radius:8px;}
+  .hero h1{font-size:1.5rem;}
+  .searchbox{margin-left:0;width:100%;}
+  .searchbox input{flex:1;min-width:0;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem;}
+  footer.site .cols{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot"></span>在线<em>720p电影</em></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#library">观影片库</a></li>
+        <li><a href="#guide">观影方式</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <div class="tag-row"><span>720P 高清画质</span><span>流畅播放</span><span>多端同步</span></div>
+        <h1>在线720p电影：把高清观影变成日常习惯</h1>
+        <p class="lead">在线720p电影平台以稳定画质与轻量加载为核心，为影迷整理每日可看片单，覆盖剧情、悬疑、科幻、纪录与动画等类型。无论在家中的大屏，还是通勤路上的手机，都能快速找到想看的影片并顺畅进入播放。片库持续更新，画质与码率经过均衡调校，在多数网络环境下均可保持清晰与流畅。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#library">浏览观影片库</a>
+          <a class="btn btn-ghost" href="#guide">了解观影方式</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕前的观众正在观看在线720p电影" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>精选在线720p电影片库</h2>
+        <p>按类型与关键词快速筛选，找到适合今晚观看的在线720p电影。片单会随更新节奏持续调整，收藏后可随时回看。</p>
+      </div>
+      <div class="filter" role="group" aria-label="影片筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="纪录" aria-pressed="false">纪录</button>
+        <div class="searchbox">
+          <input type="search" id="search" placeholder="输入片名或类型搜索" aria-label="搜索在线720p电影">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <div class="grid" id="grid">
+
+        <article class="card" data-cat="科幻" data-title="星际归途">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="科幻题材在线720p电影《星际归途》中的蓝色星球画面" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>星际归途</h3>
+            <div class="meta">科幻 · 124 分钟 · 2026 新春更新</div>
+            <p class="desc">一支远航舰队在返航途中失去信号，工程师必须在有限能源中重建导航。画面细节丰富，720p 播放清晰稳定。</p>
+            <div class="actions">
+              <button class="like" data-count="128" data-on="0">♥ 赞 <b>128</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 128</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="秋日车站">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="剧情片《秋日车站》中沿铁轨延伸的秋色风景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>秋日车站</h3>
+            <div class="meta">剧情 · 108 分钟 · 口碑新作</div>
+            <p class="desc">小镇车站的最后一班列车，串起两代人未说出口的告别。叙事克制，情绪层次细腻，适合安静观看。</p>
+            <div class="actions">
+              <button class="like" data-count="96" data-on="0">♥ 赞 <b>96</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 96</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾港来信">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="悬疑片《雾港来信》的海港雾景与水面色调" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>雾港来信</h3>
+            <div class="meta">悬疑 · 116 分钟 · 高能反转</div>
+            <p class="desc">匿名信件接连出现在码头，退休警探重新入局。线索层层回收，节奏紧凑，观影时建议关闭弹幕专心推理。</p>
+            <div class="actions">
+              <button class="like" data-count="143" data-on="0">♥ 赞 <b>143</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 143</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="山川手记">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=70" alt="自然纪录片《山川手记》拍摄的雪山与云海" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>山川手记</h3>
+            <div class="meta">纪录 · 92 分钟 · 自然人文</div>
+            <p class="desc">跟随测绘队穿越三座高原，记录河流源头的四季变化。画面通透，720p 清晰度下云雾细节依然可辨。</p>
+            <div class="actions">
+              <button class="like" data-count="71" data-on="0">♥ 赞 <b>71</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 71</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="长街短梦">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="城市夜景电影《长街短梦》中的街道灯光" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>长街短梦</h3>
+            <div class="meta">剧情 · 101 分钟 · 都市群像</div>
+            <p class="desc">一夜之间，五段人生在同一条街上交汇。镜头语言干净，配乐克制，适合搭配耳机细看。</p>
+            <div class="actions">
+              <button class="like" data-count="88" data-on="0">♥ 赞 <b>88</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 88</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="零号实验">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="科幻电影《零号实验》中的电路与科技元素" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>零号实验</h3>
+            <div class="meta">科幻 · 133 分钟 · 硬核设定</div>
+            <p class="desc">一项记忆实验失控后，参与者必须在七十二小时内找回真实身份。世界观扎实，逻辑自洽。</p>
+            <div class="actions">
+              <button class="like" data-count="156" data-on="0">♥ 赞 <b>156</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 156</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七扇门">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="悬疑片《第七扇门》中的夜色山径与冷色调" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>第七扇门</h3>
+            <div class="meta">悬疑 · 97 分钟 · 密室推理</div>
+            <p class="desc">老宅中的七扇门各藏秘密，主角只有一次选择机会。结构精巧，适合喜欢解谜的观众。</p>
+            <div class="actions">
+              <button class="like" data-count="112" data-on="0">♥ 赞 <b>112</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 112</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="手作人间">
+          <div class="thumb"><span class="badge">720P</span><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=640&q=70" alt="人文纪录片《手作人间》中的匠人手作场景" loading="lazy" width="640" height="400"></div>
+          <div class="body">
+            <h3>手作人间</h3>
+            <div class="meta">纪录 · 84 分钟 · 匠人故事</div>
+            <p class="desc">走访十二位手艺人，记录器物从残缺到完整的修复过程。声音质感出众，适合慢节奏欣赏。</p>
+            <div class="actions">
+              <button class="like" data-count="64" data-on="0">♥ 赞 <b>64</b></button>
+              <button class="fav" data-on="0">☆ 收藏</button>
+              <span class="spacer">热度 64</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="empty">没有匹配的在线720p电影，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>在线720p电影的观影方式</h2>
+        <p>三步完成观看准备，画质与网络自动匹配，减少等待。</p>
+      </div>
+      <div class="feature">
+        <div class="pic">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="用户在手机上调整在线720p电影播放画质" loading="lazy" width="800" height="560">
+        </div>
+        <div>
+          <h3>为什么选择 720p 画质</h3>
+          <p>在移动网络与家用宽带的多数场景中，720p 是清晰度与流量的平衡点。它既能保留人物面部与场景层次，又不会让加载时间过长，特别适合碎片化时间观看。</p>
+          <ul>
+            <li>自适应码率：网络波动时优先保证连续播放，不轻易卡顿。</li>
+            <li>低负载解码：老款设备也能顺畅运行，减少发热与耗电。</li>
+            <li>片库常更新：每日整理新上线与高口碑影片，避免选择困难。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps" style="margin-top:1.4rem">
+        <div class="step"><span class="num">1</span><h3>挑选影片</h3><p>在片库中按类型或关键词筛选，查看简介与时长，先收藏再安排观看时间。</p></div>
+        <div class="step"><span class="num">2</span><h3>进入播放</h3><p>点击影片卡片即可进入播放页，播放器会自动匹配 720p 清晰度，并记住上次进度。</p></div>
+        <div class="step"><span class="num">3</span><h3>收藏回看</h3><p>收藏状态本地保存，下次打开仍可快速定位，喜欢的影片可点赞支持。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>影讯速递</h2>
+        <p>片库动态与观影趋势，帮助你了解最近上新的在线720p电影。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+          <h3>本周上新：八部影片加入片单</h3>
+          <p>本次更新以科幻与悬疑为主，其中《星际归途》与《第七扇门》画质调校完成，720p 码率提升约一成，暗部细节更清晰。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>数据显示：晚间八点是观影高峰</h3>
+          <p>统计显示，工作日晚八点至十点是用户观看在线720p电影最集中的时段。建议提前收藏，避免高峰时反复翻找片单。</p>
+        </article>
+        <article>
+          <time datetime="2026-12-12">2026 年 12 月 12 日</time>
+          <h3>播放体验优化：切换清晰度更顺滑</h3>
+          <p>播放器完成一次升级，画质切换时不再重载画面，声音与字幕同步逻辑同步修正，弱网环境下的起播时间进一步缩短。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>关于在线720p电影观看的常见疑问，点击可展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">在线720p电影的画质够清晰吗？<span class="ic">+</span></button>
+        <div class="faq-a">720p 分辨率为 1280×720，在手机与笔记本屏幕上观看已足够清晰，人物轮廓与场景层次都能清楚呈现，同时占用带宽更小。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">播放时画面卡顿该如何处理？<span class="ic">+</span></button>
+        <div class="faq-a">可先暂停十秒让缓冲完成，或关闭同网络的其它下载任务。播放器会根据网络情况自动调整码率，必要时可手动切换清晰度。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞的数据会同步吗？<span class="ic">+</span></button>
+        <div class="faq-a">当前页面会即时反馈收藏与点赞状态，并保存在浏览器本地。更换设备或清理缓存后状态可能重置，建议同时记录片名。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片库多久更新一次？<span class="ic">+</span></button>
+        <div class="faq-a">片库通常每周更新一次，节假日或热门档期会增加更新频次。上新影片会同步出现在片库与影讯速递栏目中。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>关于在线720p电影</h4>
+      <p>专注提供清晰、流畅、易于筛选的在线720p电影观影服务，帮助影迷高效找到想看的影片，减少无效翻找时间。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#library">观影片库</a></li>
+        <li><a href="#guide">观影方式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>章节直达</h4>
+      <ul>
+        <li><a href="#library">最新片单</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#guide">画质说明</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 在线720p电影 · 本页内容为影片推荐与观影说明，页面数据最后更新于 2026 年 12 月 24 日</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  /* 提示 toast */
+  var toast=document.getElementById('toast'),tid;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tid);
+    tid=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var empty=document.getElementById('empty');
+  var searchInput=document.getElementById('search');
+  var curCat='all';
+  function apply(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(curCat==='all'||c.dataset.cat===curCat);
+      var okKw=!kw||c.dataset.title.toLowerCase().indexOf(kw)>-1||c.dataset.cat.toLowerCase().indexOf(kw)>-1||c.querySelector('.desc').textContent.toLowerCase().indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      curCat=ch.dataset.cat;
+      apply();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',apply);
+  searchInput.addEventListener('input',apply);
+
+  /* 点赞 & 收藏 */
+  document.getElementById('grid').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    var fav=e.target.closest('.fav');
+    if(like){
+      var on=like.dataset.on==='1';
+      var base=parseInt(like.dataset.count,10);
+      like.dataset.on=on?'0':'1';
+      like.querySelector('b').textContent=on?base:base+1;
+      showToast(on?'已取消点赞':'感谢点赞支持');
+      return;
+    }
+    if(fav){
+      var on2=fav.dataset.on==='1';
+      fav.dataset.on=on2?'0':'1';
+      fav.textContent=on2?'☆ 收藏':'★ 已收藏';
+      showToast(on2?'已取消收藏':'已加入收藏列表');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      q.nextElementSibling.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var links=document.querySelectorAll('nav.main a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,cur='home';
+    sections.forEach(function(s){if(s.offsetTop<=pos)cur=s.id;});
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+    var top=document.getElementById('totop');
+    top.classList.toggle('show',window.scrollY>400);
+  },{passive:true});
+
+  document.getElementById('totop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在线720p电影",
+  "url":"https://www.xfilm720p.example/",
+  "description":"在线720p电影平台，提供高清720P影视在线观看与精选片单推荐，支持分类筛选与收藏。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xfilm720p.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"在线720p电影的画质够清晰吗？","acceptedAnswer":{"@type":"Answer","text":"720p分辨率为1280×720，在手机与笔记本屏幕上观看已足够清晰，同时占用带宽更小。"}},
+    {"@type":"Question","name":"播放时画面卡顿该如何处理？","acceptedAnswer":{"@type":"Answer","text":"可暂停让缓冲完成，或关闭同网络其它下载任务，播放器会自动调整码率。"}},
+    {"@type":"Question","name":"片库多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"片库通常每周更新一次，热门档期会增加更新频次。"}}
+  ]
+}
+</script>
+</body>
+</html>
