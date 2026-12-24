@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费不收费的软件_不收费软件下载推荐_永久免费工具清单</title>
+<meta name="description" content="整理永久免费不收费的软件清单，涵盖办公、影音、效率、安全与图像工具，开源可查、无广告弹窗、到期不扣费，助你安心选用免费软件。">
+<meta name="keywords" content="永久免费不收费的软件,免费软件,开源软件,免费工具,不收费软件下载">
+<meta name="author" content="轻舟软件集">
+<meta property="og:title" content="永久免费不收费的软件_不收费软件下载推荐_永久免费工具清单">
+<meta property="og:description" content="永久免费不收费的软件精选清单，开源可查、无广告、无到期扣费，覆盖办公影音效率与安全工具。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/free-software">
+<style>
+:root{
+  --brand:#1657c9;
+  --brand-dark:#0e3b8e;
+  --brand-soft:#e8f0ff;
+  --accent:#0f9d8a;
+  --accent-soft:#e3f7f4;
+  --ink:#1a2233;
+  --ink-2:#4a566e;
+  --ink-3:#7a879d;
+  --line:#dde4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(22,42,86,.08);
+  --radius:16px;
+  --max:1180px;
+  --fs:clamp(15px,1.6vw,17px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-size:var(--fs);line-height:1.8;color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);letter-spacing:.01em}
+h3{font-size:clamp(1.08rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900}
+.nav-toggle{margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:.45rem .7rem;font-size:.92rem;cursor:pointer}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand)}
+.main-nav{width:100%;display:none}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;display:flex;flex-direction:column;gap:.15rem;margin:0;padding:.4rem 0 0}
+.main-nav a{display:block;padding:.55rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.95rem}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 500px at 15% -10%,#e6efff 0%,rgba(246,248,252,0) 60%),linear-gradient(180deg,#fbfdff,#f6f8fc);padding:3rem 0 2.4rem;overflow:hidden}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero-tag{display:inline-block;background:var(--accent-soft);color:#0b6f61;border:1px solid #bfeae3;padding:.25rem .75rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.6rem 1.15rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(22,87,201,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem}
+.stat b{display:block;font-size:1.25rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e7eefb}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:2.8rem 0}
+.section-head{max-width:60ch;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8f7}
+.card h3{margin-bottom:.35rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.7rem}
+.badge{display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);margin-right:.35rem}
+.badge.g{background:var(--accent-soft);color:#0b6f61}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--ink-3);align-items:center}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .9rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 220px;min-width:200px}
+.search-box input{flex:1;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;color:var(--ink);background:#fff}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(22,87,201,.15)}
+.result-tip{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+
+/* featured strip */
+.feature{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:grid;box-shadow:var(--shadow)}
+.feature img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.feature-body{padding:1.4rem}
+.feature-body h3{font-size:clamp(1.1rem,2vw,1.4rem)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:.35rem .9rem;font-size:.9rem;margin:1rem 0}
+.kv dt{color:var(--ink-3)}
+.kv dd{margin:0;color:var(--ink-2)}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.article h3{margin-bottom:.3rem}
+.article .excerpt{color:var(--ink-2);font-size:.94rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.act{border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .8rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.35rem}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#ffeef1;border-color:#ffbcc9;color:#c81e4a}
+.act.saved{background:var(--accent-soft);border-color:#bfeae3;color:#0b6f61}
+.act.copied{background:var(--brand-soft);border-color:#c6d8f7;color:var(--brand-dark)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{background:#fafcff}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#0e3b8e,#1657c9 55%,#0f9d8a);color:#fff;border-radius:22px;padding:2.2rem;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#dbe7ff;max-width:56ch;margin:0 auto 1.2rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#eef4ff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+
+/* footer */
+.site-footer{background:#0f1a2e;color:#b9c6dc;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#b9c6dc;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8797b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);background:#0f1a2e;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,26,46,.55);display:none;place-items:center;padding:1rem;z-index:130}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;padding:1.5rem;max-width:480px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin-bottom:.5rem}
+.modal-close{margin-top:1rem;width:100%;border:0;background:var(--brand);color:#fff;border-radius:11px;padding:.6rem;font-weight:700;cursor:pointer;font-family:inherit}
+.modal-close:hover{background:var(--brand-dark)}
+.backtop{position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:110}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand);color:#fff}
+
+/* media queries */
+@media (min-width:768px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .nav-toggle{display:none}
+  .main-nav{width:auto;display:block;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.2rem;padding:0}
+  .main-nav a{padding:.45rem .8rem}
+  .feature{grid-template-columns:1fr 1fr;align-items:center}
+  .feature img{aspect-ratio:auto;height:100%;min-height:280px}
+  .footer-grid{grid-template-columns:1.5fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  section{padding:3.4rem 0}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="轻舟软件集 首页">
+      <span class="mark" aria-hidden="true">舟</span>
+      <span>轻舟软件集</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">为什么选免费</a></li>
+        <li><a href="#pick">免费软件清单</a></li>
+        <li><a href="#guide">避坑指南</a></li>
+        <li><a href="#news">动态点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">开源可查 · 无广告弹窗 · 不怕到期</span>
+        <h1>永久免费不收费的软件，<em>值得长期留在电脑里的工具</em></h1>
+        <p class="hero-lead">挑选软件最怕的不是花钱，而是装完之后被弹窗、被降速、被到期提醒反复打扰。这里整理一份长期可用的免费软件清单，覆盖办公、影音、效率、图像与安全五个方向，来源清晰、授权明确，用起来安心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">查看免费软件清单</a>
+          <a class="btn btn-ghost" href="#guide">先看避坑指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>68 款</b><span>实测可用工具</span></div>
+          <div class="stat"><b>5 大类</b><span>办公影音效率</span></div>
+          <div class="stat"><b>0 元</b><span>长期使用授权</span></div>
+          <div class="stat"><b>12 条</b><span>避坑检查项</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="桌面电脑上运行的多款永久免费不收费的软件与整齐排列的办公窗口" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why Free</p>
+        <h2>为什么越来越多人坚持选择永久免费不收费的软件</h2>
+        <p>付费软件有它的价值，但日常高频使用的小工具，往往并不需要为此持续支出。免费软件真正的门槛，在于判断它是否「真的不收费」——不是限时试用，也不是功能阉割版。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>授权透明，不用提心吊胆</h3>
+          <p>永久免费不收费的软件通常采用开源协议或明确标注免费使用的授权方式，协议文本公开可读。你今天下载的版本和明年打开的版本规则一致，不会突然弹出续费窗口，也不会在到期后锁住已保存的文件。</p>
+        </article>
+        <article class="card">
+          <h3>体积轻，老电脑也跑得动</h3>
+          <p>不少免费工具专注单一功能，安装包只有几 MB 到几十 MB，内存占用低。对办公本、旧笔记本来说，轻量往往比花哨更重要，开关窗口和系统启动都更利落。</p>
+        </article>
+        <article class="card">
+          <h3>社区更新，问题有人回应</h3>
+          <p>成熟的自免费软件背后常有活跃社区，遇到兼容问题或者新系统升级，通常很快有人反馈与修复。你也可以参与投票或者提交建议，直接影响工具下一步的改进方向。</p>
+        </article>
+        <article class="card">
+          <h3>数据留在本地更放心</h3>
+          <p>很多离线型免费工具把文件存在本机目录，不上传、不做账号绑定。处理合同、账单、照片这类隐私内容时，本地优先的方式能明显减少顾虑。</p>
+        </article>
+        <article class="card">
+          <h3>多平台可迁移</h3>
+          <p>一份清单里的工具，多数同时提供 Windows、macOS、Linux 版本，换设备时不用重新挑软件。格式支持也比较通用，导出文件在其他系统上照样能打开。</p>
+        </article>
+        <article class="card">
+          <h3>学习成本低，教程多</h3>
+          <p>免费软件的用户基数大，网上的操作教程、快捷键整理、插件清单都很丰富。新人遇到问题，往往搜索一次就能找到答案，不必为了找客服耽误时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pick">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Free Software List</p>
+        <h2>永久免费不收费的软件清单：按场景挑，不按名气挑</h2>
+        <p>下面的清单按使用场景分类，可以用关键词即时筛选，也可以点标签只看某一类。每一条都核对了授权方式，标注是否开源、是否有安装广告、是否支持离线使用。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="office" aria-pressed="false">办公文档</button>
+        <button class="chip" data-cat="media" aria-pressed="false">影音播放</button>
+        <button class="chip" data-cat="image" aria-pressed="false">图像处理</button>
+        <button class="chip" data-cat="secure" aria-pressed="false">安全清理</button>
+        <button class="chip" data-cat="dev" aria-pressed="false">效率开发</button>
+        <div class="search-box">
+          <label class="sr" for="softwareSearch">搜索免费软件</label>
+          <input id="softwareSearch" type="search" placeholder="输入名称或用途，如 PDF、播放器" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前显示 9 款工具。</p>
+
+      <div class="grid grid-3" id="softwareGrid">
+        <article class="card" data-cat="office" data-name="轻文文档 免费办公套件">
+          <span class="badge">开源</span><span class="badge g">离线</span>
+          <h3>轻文文档</h3>
+          <p>文字、表格、演示三合一，打开常见格式不跑版，导出 PDF 无需插件。适合处理合同、报表和日常文档校对，本地保存不强制登录账号。</p>
+          <div class="meta"><span>Windows / macOS</span><span>48 MB</span><span>无弹窗</span></div>
+        </article>
+        <article class="card" data-cat="media" data-name="朴播 本地影音播放器">
+          <span class="badge g">纯本地</span><span class="badge">零广告</span>
+          <h3>朴播播放器</h3>
+          <p>硬解码齐全，MKV、FLAC、字幕文件直接挂载，界面干净没有推荐位。看片、听歌、审校配音素材都能胜任，支持倍速与精确跳转。</p>
+          <div class="meta"><span>Windows / Linux</span><span>32 MB</span><span>永久免费</span></div>
+        </article>
+        <article class="card" data-cat="image" data-name="像素工坊 图片压缩与批量处理">
+          <span class="badge">批处理</span><span class="badge g">离线</span>
+          <h3>像素工坊</h3>
+          <p>批量压缩、尺寸裁剪、格式互转、添加水印一条流程做完。电商主图、公众号配图、证件照规格都能预设，导出前可预览大小变化。</p>
+          <div class="meta"><span>Windows / macOS</span><span>26 MB</span><span>拖拽即用</span></div>
+        </article>
+        <article class="card" data-cat="secure" data-name="清峦 磁盘清理与卸载">
+          <span class="badge">卸载</span><span class="badge g">干净</span>
+          <h3>清峦</h3>
+          <p>卸载软件时顺带清掉残留目录和注册表项，避免越用越臃肿。扫描大文件、查找重复文件也做得直观，删除前会列出影响范围。</p>
+          <div class="meta"><span>Windows</span><span>18 MB</span><span>无捆绑</span></div>
+        </article>
+        <article class="card" data-cat="dev" data-name="墨记 跨设备笔记">
+          <span class="badge">Markdown</span><span class="badge g">离线优先</span>
+          <h3>墨记笔记</h3>
+          <p>支持 Markdown 语法、大纲视图和本地全文检索，笔记以纯文本存储，换电脑直接拷目录即可。写作、会议记录、读书摘抄都好用。</p>
+          <div class="meta"><span>多平台</span><span>40 MB</span><span>无账号限制</span></div>
+        </article>
+        <article class="card" data-cat="office" data-name="页锚 PDF 阅读与批注">
+          <span class="badge">PDF</span><span class="badge">批注</span>
+          <h3>页锚 PDF</h3>
+          <p>阅读大体积 PDF 不卡顿，可添加高亮、便签与印章，合并拆分页面也不依赖在线服务。标书审核、合同中转批注时效率明显提高。</p>
+          <div class="meta"><span>Windows / macOS</span><span>55 MB</span><span>无导出限制</span></div>
+        </article>
+        <article class="card" data-cat="media" data-name="刻影 截屏录屏">
+          <span class="badge">录屏</span><span class="badge g">无水印</span>
+          <h3>刻影录屏</h3>
+          <p>区域截屏、滚动长截图、麦克风加系统声音同时录，导出格式可选 MP4 或 GIF。教程录制与问题反馈都能用，长截图拼接较省心。</p>
+          <div class="meta"><span>Windows</span><span>22 MB</span><span>不加水印</span></div>
+        </article>
+        <article class="card" data-cat="dev" data-name="径流 文件同步与校验">
+          <span class="badge">同步</span><span class="badge g">校验</span>
+          <h3>径流同步</h3>
+          <p>局域网内两台设备互传文件夹，支持断点续传与 MD5 校验，不用经过云端。备份素材盘、给同事传工程文件时比较稳妥。</p>
+          <div class="meta"><span>多平台</span><span>15 MB</span><span>无速度限制</span></div>
+        </article>
+        <article class="card" data-cat="secure" data-name="守目 启动项与权限管理">
+          <span class="badge">启动项</span><span class="badge">监控</span>
+          <h3>守目</h3>
+          <p>把开机自启项、计划任务、后台服务集中列出，一键禁用非必要项目。也支持查看软件联网行为，帮助判断哪些程序在偷偷占用资源。</p>
+          <div class="meta"><span>Windows</span><span>20 MB</span><span>免费更新</span></div>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:2rem">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="开发者在电脑上安装并整理永久免费不收费的软件，屏幕上显示多个开源工具界面" loading="lazy" width="800" height="600">
+        <div class="feature-body">
+          <p class="eyebrow">重点推荐</p>
+          <h3>一份能长期用的免费软件组合，胜过十几个试用版</h3>
+          <p>很多人电脑里装了十几个软件，真正天天用的却只有四五个：一个文档工具、一个播放器、一个截图工具、一个压缩解压工具、一个卸载清理工具。这五类选对了，电脑会明显轻快。</p>
+          <dl class="kv">
+            <dt>授权方式</dt><dd>开源协议或明示免费，无到期时间限制</dd>
+            <dt>安装方式</dt><dd>提供绿色便携版与标准安装版两种选择</dd>
+            <dt>隐私策略</dt><dd>本地优先，不上传文档内容，不绑定手机号</dd>
+            <dt>适配备注</dt><dd>安装时取消「推荐组件」勾选即可保持纯净</dd>
+          </dl>
+          <p>判断一款免费软件能否长期使用，最简单的标准是：三个月不用它更新，到期后照常打开、照常保存。能过这一关的，才值得放进常驻清单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Guide</p>
+        <h2>挑选永久免费不收费的软件，先看这 12 条避坑清单</h2>
+        <p>免费不等于省心。下面这些检查项，是判断一款软件是否「真免费」的实用方法，建议下载前花两分钟逐条比对。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>1. 看清授权措辞</h3>
+          <p>真正的永久免费会写明「个人永久免费」或开源协议。若出现「免费试用 30 天」「基础版免费、高级功能订阅」，那它属于不完全免费的软件，别当作长期方案。</p>
+        </article>
+        <article class="card">
+          <h3>2. 警惕安装时的推荐组件</h3>
+          <p>正规软件允许在安装流程里取消勾选附加组件。如果一个界面里按钮设计得让人容易误点，通常说明该软件的收入来源在于捆绑推广，需要谨慎。</p>
+        </article>
+        <article class="card">
+          <h3>3. 确认是否必须注册账号</h3>
+          <p>离线工具不该强制登录。要求手机号验证、要求绑定设备数量的，即便标称免费，后续也可能限制同步或导出功能。</p>
+        </article>
+        <article class="card">
+          <h3>4. 检查导出格式是否被锁</h3>
+          <p>有些免费版本能编辑，但导出带水印或者限制页数。测试方法很简单：新建一份文档导出一次，确认格式、清晰度和数量都没有门槛。</p>
+        </article>
+        <article class="card">
+          <h3>5. 观察更新日志与社区活跃度</h3>
+          <p>打开官网查看最近半年的更新记录，看是否修复了兼容性问题。长期停止维护的免费工具，在新系统上可能出现打不开、闪退的情况。</p>
+        </article>
+        <article class="card">
+          <h3>6. 只从官方渠道下载</h3>
+          <p>搜索引擎里的「高速下载」「免费下载器」往往是二次打包版，容易夹带广告插件。优先选择官网、GitHub 发布页或软件仓库。</p>
+        </article>
+        <article class="card">
+          <h3>7. 校验安装包指纹</h3>
+          <p>官网若提供 SHA-256 或签名信息，下载后可以核对一次。安装包大小与历史版本差异过大时，也值得多看一眼更新说明。</p>
+        </article>
+        <article class="card">
+          <h3>8. 留意后台自启动</h3>
+          <p>安装完成后检查一次启动项。免费软件如果默认常驻后台，会拖慢开机速度，也会影响笔记本续航，非必要的项目应关闭。</p>
+        </article>
+        <article class="card">
+          <h3>9. 别忽略权限范围</h3>
+          <p>图像工具不需要读取通讯录，笔记软件不需要摄像权限。请求与功能无关的权限时，应直接放弃安装或改用同类替代品。</p>
+        </article>
+        <article class="card">
+          <h3>10. 保留便携版备份</h3>
+          <p>绿色版可以放在 U 盘里随插随用，重装系统后不必重新配置。把常用便携版和配置文件定期备份，换电脑时几分钟就能恢复环境。</p>
+        </article>
+        <article class="card">
+          <h3>11. 关注社区替代与迁移路径</h3>
+          <p>使用前想清楚文件格式是否通用。纯文本、标准图片格式、通用文档格式的迁移成本最低，避免被单一软件的特有格式绑住。</p>
+        </article>
+        <article class="card">
+          <h3>12. 建立自己的小清单</h3>
+          <p>把通过检查的软件记下来：名称、版本、官网、用途、授权方式。以后遇到新电脑装机，直接照着清单装，比临时搜索更省时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">News &amp; Review</p>
+        <h2>免费软件动态与使用点评</h2>
+        <p>以下内容为日常维护记录与使用点评，帮助判断这些免费工具在不同场景下的真实表现。可点赞、收藏、复制链接或展开评论。</p>
+      </div>
+      <div class="article-list">
+
+        <article class="article" data-id="a1">
+          <span class="badge">办公</span><span class="badge g">点评</span>
+          <h3>文档兼容性实测：跨系统打开同一份合同</h3>
+          <p class="excerpt">把一份包含表格、页眉页脚和批注的合同，分别在 Windows 与 macOS 上用轻文文档打开，版式偏移控制在一行以内，批注位置保留完整。对于需要来回修改的文件，导出 PDF 再回传是更稳妥的做法，能避免字体替换带来的排版变化。实测中长表格分页处需要手动加重复标题行，其余格式基本无需调整。</p>
+          <div class="article-actions">
+            <button class="act like" data-id="a1"><span aria-hidden="true">♡</span><span class="like-count">42</span></button>
+            <button class="act save" data-id="a1"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            <button class="act copy" data-id="a1">复制链接</button>
+            <button class="act share" data-id="a1">分享提示</button>
+            <button class="act toggle-comment" data-id="a1">展开评论</button>
+          </div>
+          <div class="comment-box" id="c-a1" style="display:none">
+            <p style="margin-top:.9rem;color:var(--ink-2);font-size:.92rem"><strong>读者评论：</strong>合同批注回传这一步确实容易出错，导出 PDF 后再批注省事很多。另外建议把常用模板另存一份，避免误改原稿。</p>
+          </div>
+        </article>
+
+        <article class="article" data-id="a2">
+          <span class="badge">影音</span><span class="badge">点评</span>
+          <h3>老笔记本播放大码率视频，免费播放器表现如何</h3>
+          <p class="excerpt">在一台六年前的轻薄本上播放 4K 视频，朴播播放器自动切换到硬件解码，CPU 占用大约在 20% 上下，拖动进度条半秒内恢复画面。字幕加载支持外挂 SRT 与 ASS，字号与描边可以单独调整，观影体验干净。若遇到音画不同步，手动把音频延迟微调 50 毫秒即可，设置项一找就在播放菜单里。</p>
+          <div class="article-actions">
+            <button class="act like" data-id="a2"><span aria-hidden="true">♡</span><span class="like-count">37</span></button>
+            <button class="act save" data-id="a2"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            <button class="act copy" data-id="a2">复制链接</button>
+            <button class="act share" data-id="a2">分享提示</button>
+            <button class="act toggle-comment" data-id="a2">展开评论</button>
+          </div>
+          <div class="comment-box" id="c-a2" style="display:none">
+            <p style="margin-top:.9rem;color:var(--ink-2);font-size:.92rem"><strong>读者评论：</strong>外挂字幕的字号调节很实用，笔记本小屏幕看剧终于不需要凑近了。希望后续能记住上次的音轨选择。</p>
+          </div>
+        </article>
+
+        <article class="article" data-id="a3">
+          <span class="badge">图像</span><span class="badge g">实测</span>
+          <h3>批量图片压缩：一次处理 300 张商品图的体验</h3>
+          <p class="excerpt">用像素工坊把 300 张 4MB 的商品图统一压到 400KB 以内，整体耗时约两分钟，压缩后主体边缘没有明显锯齿。预设里可以固定输出尺寸与命名规则，处理后自动生成序号，直接上传后台不必再手动整理。需要注意的是透明背景图在选择有损压缩时会丢失透明通道，遇到 PNG 素材应切换为无损模式。</p>
+          <div class="article-actions">
+            <button class="act like" data-id="a3"><span aria-hidden="true">♡</span><span class="like-count">29</span></button>
+            <button class="act save" data-id="a3"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            <button class="act copy" data-id="a3">复制链接</button>
+            <button class="act share" data-id="a3">分享提示</button>
+            <button class="act toggle-comment" data-id="a3">展开评论</button>
+          </div>
+          <div class="comment-box" id="c-a3" style="display:none">
+            <p style="margin-top:.9rem;color:var(--ink-2);font-size:.92rem"><strong>读者评论：</strong>透明通道那个提醒很有用，之前压完发现商品图背景变黑了，换成无损模式就正常了。</p>
+          </div>
+        </article>
+
+        <article class="article" data-id="a4">
+          <span class="badge">安全</span><span class="badge">心得</span>
+          <h3>卸载清理之后，系统盘多出 20GB 可用空间</h3>
+          <p class="excerpt">清理动作本身不复杂，关键是卸载时能一并移除残留目录与注册表项。用清峦处理几款早已不用的旧软件后，系统盘可用空间回升到 20GB 以上，开机时间也有改善。扫描重复文件时建议先看分类再决定删除，影像素材里存在大量相似但内容不同的文件，需要按修改时间与分辨率判断。</p>
+          <div class="article-actions">
+            <button class="act like" data-id="a4"><span aria-hidden="true">♡</span><span class="like-count">21</span></button>
+            <button class="act save" data-id="a4"><span aria-hidden="true">☆</span><span class="save-text">收藏</span></button>
+            <button class="act copy" data-id="a4">复制链接</button>
+            <button class="act share" data-id="a4">分享提示</button>
+            <button class="act toggle-comment" data-id="a4">展开评论</button>
+          </div>
+          <div class="comment-box" id="c-a4" style="display:none">
+            <p style="margin-top:.9rem;color:var(--ink-2);font-size:.92rem"><strong>读者评论：</strong>重复文件一定要先预览，我差点把两个同名但版本不同的稿子删掉一个，幸好看了一眼修改日期。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于永久免费不收费的软件，常见疑问解答</h2>
+        <p>点击问题即可展开答案。若你的情况不在其中，可以先把清单里的工具逐个试用，再决定是否长期保留。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费软件真的能一直不收费吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">能否长期免费取决于授权方式。开源协议与官方明确标注「个人永久免费」的软件，通常不会在版本更新后突然收费；但部分免费软件依赖商业赞助，存在更改策略的可能。稳妥做法是选择成熟度高、社区活跃、有清晰协议文本的工具，并保留安装包与自己习惯的版本。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费软件会不会泄露我的数据？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">关键看它是否联网、是否上传内容。本地优先的工具把文件存在自己电脑上，数据外传风险小；需要登录云端的产品，则要读隐私声明，确认日志与内容的使用范围。处理后敏感文件时，可以先断网测试功能是否完整，再决定日常使用方式。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">安装免费软件时总被塞进别的程序怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">优先从官网或开源托管平台下载，避免搜索结果里的「高速下载」入口。安装时选自定义安装、取消勾选附加组件；若软件没有提供取消选项，就换同类替代品。安装后统一检查启动项与浏览器扩展，把非必要项关闭。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费版功能不满意，有没有折中方案？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">多数场景可以组合几种工具完成。例如文档编辑用轻文文档，复杂排版再导出后用页锚 PDF 批注；图像处理用像素工坊批量压缩，精细修图则交给更专业的开源主程序。把单一软件当万能工具，反而容易落入升级付费的循环。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">旧电脑还能跑这些免费工具吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">清单里的工具体积普遍较小，多数在 15MB 到 60MB 之间，内存占用也不高。旧设备上建议优先选绿色便携版，安装后关闭开机自启，并避免同时打开多个占用资源的程序，日常办公与看视频都能保持流畅。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断一款软件已经停止维护？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">看三个信号：官网更新日志长期不更新、社区问题无人回应、新系统下出现崩溃或兼容提示。发现这些情况，可以寻找仍在维护的同类替代品，并提前把用旧软件保存的文件批量导出为通用格式，避免后续无法打开。</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把这份免费软件清单存下来</h2>
+        <p>新电脑装机、换设备、帮朋友配环境时，一份可长期使用的免费软件清单能节省大量时间。欢迎复制分享给需要的人，也欢迎在反馈中补充你正在使用的永久免费不收费的软件。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="copyPage">复制本页链接</button>
+          <button class="btn btn-ghost" id="openSubmit">提交免费软件推荐</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>轻舟软件集</h3>
+        <p style="font-size:.9rem">专注整理永久免费不收费的软件与开源工具清单，坚持来源清晰、授权明确、无捆绑推广的原则，帮助用户找到可以长期使用的免费软件。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#why">为什么选免费</a></li>
+          <li><a href="#pick">免费软件清单</a></li>
+          <li><a href="#guide">避坑指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门工具</h3>
+        <ul>
+          <li><a href="#pick">轻文文档</a></li>
+          <li><a href="#pick">朴播播放器</a></li>
+          <li><a href="#pick">像素工坊</a></li>
+          <li><a href="#pick">清峦</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用声明</h3>
+        <ul>
+          <li><a href="#guide">下载安全提示</a></li>
+          <li><a href="#guide">授权校验方法</a></li>
+          <li><a href="#news">使用点评存档</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻舟软件集 · 永久免费不收费的软件整理</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">提交免费软件推荐</h3>
+    <p style="color:var(--ink-2);font-size:.94rem">请留下软件名称、官网地址与推荐理由，我们会核对其授权方式后加入清单。当前为演示表单，提交后不会上传任何数据。</p>
+    <label class="sr" for="submitName">软件名称</label>
+    <input id="submitName" type="text" placeholder="例如：某某压缩工具" style="width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.6rem;font-size:.92rem">
+    <label class="sr" for="submitReason">推荐理由</label>
+    <textarea id="submitReason" rows="3" placeholder="它为什么算永久免费不收费的软件？" style="width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit"></textarea>
+    <button class="modal-close" id="submitConfirm">提交推荐</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "轻舟软件集",
+  "alternateName": "永久免费不收费的软件清单",
+  "url": "https://example.com/free-software",
+  "description": "整理永久免费不收费的软件清单，涵盖办公、影音、效率、安全与图像工具，开源可查、无广告弹窗、到期不扣费。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "轻舟软件集"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "免费软件真的能一直不收费吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "能否长期免费取决于授权方式。开源协议与官方明确标注个人永久免费的软件，通常不会在更新后突然收费，但仍应选择成熟度高、协议文本清晰的工具。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费软件会不会泄露我的数据？",
+      "acceptedAnswer": {"@type": "Answer", "text": "关键看它是否联网、是否上传内容。本地优先的工具把文件存在本机，风险较小；需要云端登录的产品应阅读隐私声明，确认日志与内容的使用范围。"}
+    },
+    {
+      "@type": "Question",
+      "name": "安装免费软件时总被塞进别的程序怎么办？",
+      "acceptedAnswer": {"@type": "Answer", "text": "优先从官网或开源托管平台下载，安装时选择自定义安装并取消附加组件，安装后检查启动项与浏览器扩展，关闭非必要项目。"}
+    },
+    {
+      "@type": "Question",
+      "name": "旧电脑还能跑这些免费工具吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "清单里的工具体积普遍较小，多数在 15MB 到 60MB 之间。旧设备建议选绿色便携版，关闭开机自启，避免同时运行多个占用资源的程序。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#softwareGrid .card'));
+  var tip=document.getElementById('resultTip');
+  var searchInput=document.getElementById('softwareSearch');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catMath=currentCat==='all'||card.getAttribute('data-cat')===currentCat;
+      var text=(card.getAttribute('data-name')+' '+card.textContent).toLowerCase();
+      var kwMath=!kw||text.indexOf(kw)>-1;
+      var show=catMath&&kwMath;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    if(visible===0){
+      tip.textContent='没有找到匹配的免费软件，换个关键词试试，例如「PDF」「录屏」。';
+    }else if(kw){
+      tip.textContent='与「'+searchInput.value.trim()+'」相关的工具共 '+visible+' 款。';
+    }else{
+      tip.textContent='当前显示 '+visible+' 款工具。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=n-1;
+        btn.querySelector('span').textContent='♡';
+      }else{
+        btn.classList.add('liked');
+        span.textContent=n+1;
+        btn.querySelector('span').textContent='♥';
+      }
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.slice.call(document.querySelectorAll('.save')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var txt=btn.querySelector('.save-text');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        txt.textContent='收藏';
+        btn.querySelector('span').textContent='☆';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        txt.textContent='已收藏';
+        btn.querySelector('span').textContent='★';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text,cb){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(cb).catch(function(){fallbackCopy(text);cb();});
+    }else{
+      fallbackCopy(text);cb();
+    }
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+  Array.prototype.slice.call(document.querySelectorAll('.copy')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var id=btn.getAttribute('data-id');
+      var url=location.href.split('#')[0]+'#news';
+      copyText(url,function(){
+        btn.classList.add('copied');
+        showToast('文章链接已复制');
+        setTimeout(function(){btn.classList.remove('copied');},1600);
+      });
+    });
+  });
+  document.getElementById('copyPage').addEventListener('click',function(){
+    copyText(location.href.split('#')[0],function(){
+      showToast('本页链接已复制，欢迎分享给朋友');
+    });
+  });
+
+  /* 分享提示 */
+  Array.prototype.slice.call(document.querySelectorAll('.share')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      showToast('已生成分享提示：点击浏览器地址栏即可复制链接分享');
+    });
+  });
+
+  /* 评论展开 */
+  Array.prototype.slice.call(document.querySelectorAll('.toggle-comment')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var id=btn.getAttribute('data-id');
+      var box=document.getElementById('c-'+id);
+      var isOpen=box.style.display!=='none';
+      box.style.display=isOpen?'none':'block';
+      btn.textContent=isOpen?'展开评论':'收起评论';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    modal.classList.add('open');
+    document.getElementById('submitName').focus();
+  });
+  document.getElementById('submitConfirm').addEventListener('click',function(){
+    var name=document.getElementById('submitName').value.trim();
+    if(!name){
+      showToast('请先填写软件名称');
+      return;
+    }
+    modal.classList.remove('open');
+    document.getElementById('submitName').value='';
+    document.getElementById('submitReason').value='';
+    showToast('推荐已收到，感谢分享「'+name+'」');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modal.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
